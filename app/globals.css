@@ -61,7 +61,7 @@ h1, h2, h3 { font-family: var(--font-head), var(--font-body), sans-serif; line-h
 .nav-links a:hover { color: var(--text); }
 
 /* hero */
-.hero { padding: 110px 0 80px; }
+.hero { padding: 56px 0 48px; }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 8px;
   font-size: 13px; color: var(--teal);
@@ -92,8 +92,14 @@ h1, h2, h3 { font-family: var(--font-head), var(--font-body), sans-serif; line-h
 .stat span { color: var(--muted); font-size: 14px; }
 
 /* sections */
-section { padding: 90px 0; }
-.section-head { margin-bottom: 44px; }
+section { padding: 56px 0; position: relative; }
+/* thin teal-to-amber divider between sections */
+section::before {
+  content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: min(var(--max), calc(100% - 48px)); height: 1px; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(70, 214, 200, 0.55) 30%, rgba(242, 182, 84, 0.55) 70%, transparent);
+}
+.section-head { margin-bottom: 32px; }
 .section-head .kicker { color: var(--teal); font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; }
 .section-head h2 { font-size: clamp(30px, 4vw, 44px); margin-top: 10px; }
 
@@ -328,11 +334,11 @@ footer .container { display: flex; justify-content: space-between; flex-wrap: wr
 }
 @media (max-width: 600px) {
   .container { padding: 0 16px; }
-  .hero { padding: 70px 0 50px; }
+  .hero { padding: 36px 0 32px; }
   .stats { grid-template-columns: 1fr; }
   .nav-links a:not(.keep) { display: none; }
   .services, .process, .form-row { grid-template-columns: 1fr; }
   .contact-grid { padding: 32px 18px; }
   .phone { width: 200px; height: 420px; }
-  section { padding: 64px 0; }
+  section { padding: 40px 0; }
 }
