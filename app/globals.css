@@ -233,6 +233,10 @@ footer .container { display: flex; justify-content: space-between; flex-wrap: wr
 
 /* section subtitle, generic kicker */
 .section-sub { color: var(--muted); font-size: 17px; max-width: 640px; margin-top: 12px; }
+.section-link { display: inline-block; margin-top: 14px; color: var(--teal); font-weight: 600; font-size: 15px; }
+.section-link:hover { text-decoration: underline; }
+footer .footer-link { color: var(--teal); }
+footer .footer-link:hover { text-decoration: underline; }
 .contact-box .kicker { color: var(--teal); font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 10px; }
 
 /* service extras */

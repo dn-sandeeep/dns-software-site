@@ -71,6 +71,9 @@ export default function Home() {
             <div className="kicker">Our work</div>
             <h2>Apps we’ve shipped</h2>
             <p className="section-sub">Consumer apps live on Google Play, and custom business apps that remove day-to-day bottlenecks.</p>
+            {data.links.playStore && (
+              <a className="section-link" href={data.links.playStore} target="_blank" rel="noopener noreferrer">View all our apps on Google Play ↗</a>
+            )}
           </div>
           <ProjectsGrid projects={data.projects} />
         </div>
